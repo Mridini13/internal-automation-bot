@@ -1,0 +1,12 @@
+Issue #451
+
+Customer reports login failures after the latest deployment.
+
+Possible causes:
+- Database timeout
+- Expired authentication token
+
+Action required:
+- Investigate logs
+- Roll back if necessary
+- Notify customer after fix
